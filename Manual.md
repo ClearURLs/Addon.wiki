@@ -1,10 +1,14 @@
-# Interface
+**Attention this article is deprecated.**
+
+***
+
+# Manual
 **Please note:** the following descriptions refers to versions **1.2.1.x**.
 
 ## Structure
 **ClearURLs** is divided into two areas. The **[head](#head)** _(1)_ and **[body](#body)** _(2-5)_.
 
-![Image of structure](https://github.com/KevinRoebert/ClearUrls/blob/master/promotion/wiki_screens/interface_structure_v_1.2.1.4.png?raw=true)[1]
+![Image of structure](https://gitlab.com/KevinRoebert/ClearUrls/raw/master/promotion/wiki_screens/interface_structure_v_1.2.1.4.png)[1]
 
 ### Head
 The head is marked as "**1.**" in the image [_1_] above. The head consists of the logo (_orange trash can_), the addon name (_ClearURLs_) and the version number.
@@ -49,3 +53,5 @@ Under the heading "**Rules-Status**" (_4._) stands the status of the rules file.
 
 #### Log-Button
 With the log button (_5._) you get to the log file.
+
+Here you can find a step by step tutorial "How to enable logging in ClearURLs": https://www.youtube-nocookie.com/embed/Rm1YkwXQDSM
